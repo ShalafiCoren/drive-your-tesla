@@ -22,7 +22,7 @@ Then open <http://localhost:5199/>. Nothing is sent outside your computer.
 | Mode | Page | What it is |
 | --- | --- | --- |
 | Race («Carrera») | `index.html` | A 2,386 m street circuit at night in the rain, with people behind the barriers, traffic and a replay. From the menu you choose a free drive («Paseo») or laps against the clock. |
-| Neighbourhood drive («Paseo por el barrio») | `calle.html` | A free drive by day through a real neighbourhood. Its map data is **not** in this repository: put it in `datos-barrio/` or point the variable `BARRIO_DIR` at it. Without it, this page says that a part of the game is missing. |
+| Neighbourhood drive («Paseo por el barrio») | `calle.html` | A free drive by day through a real neighbourhood. Its map data is **not** in this repository: it is in [drive-your-neighborhood](https://github.com/ShalafiCoren/drive-your-neighborhood). Put it in `datos-barrio/` or point the variable `BARRIO_DIR` at it. Without it, this page says that a part of the game is missing. |
 
 ## Wraps
 
@@ -47,7 +47,7 @@ Some tests and test pages of the original no longer match this version: `physics
 
 ## What is not included, and why
 
-- The neighbourhood map data: it is a separate project.
+- The neighbourhood map data: it is a separate project, [drive-your-neighborhood](https://github.com/ShalafiCoren/drive-your-neighborhood).
 - The wrap drawings: they belong to their author. Only the list of folders (`wraps.json`) is here.
 - Photos and videos of the author's own car.
 - The wraps server, the desktop launcher and the tools that put the game on a website: they only work on the author's computer.
@@ -67,7 +67,7 @@ Some tests and test pages of the original no longer match this version: `physics
 
 Para arrancarlo hace falta Node.js 22.18 o más nuevo. Se escribe `npm install` y después `npm run dev`, y se abre <http://localhost:5199/>.
 
-Tiene dos modos. «Carrera» es `index.html`: un circuito urbano de noche, con paseo libre o vueltas contra el reloj. «Paseo por el barrio» es `calle.html`: necesita los datos del mapa, que no vienen aquí.
+Tiene dos modos. «Carrera» es `index.html`: un circuito urbano de noche, con paseo libre o vueltas contra el reloj. «Paseo por el barrio» es `calle.html`: necesita los datos del mapa, que están en el repositorio [drive-your-neighborhood](https://github.com/ShalafiCoren/drive-your-neighborhood).
 
 Los vinilos se dejan en las carpetas de `wraps.json`. Los dibujos no vienen. El modelo del coche es de Tesla, Inc. y no está bajo la licencia de este repositorio.
 
