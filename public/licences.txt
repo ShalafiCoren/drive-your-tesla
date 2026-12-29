@@ -1,0 +1,60 @@
+Trollvei 84
+===========
+Code: MIT. Models, textures, sound data, pictures: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Scans of bark, stone, forest floor and the sky: Poly Haven, https://polyhaven.com, CC0. Thank you!
+All sources: CREDITS.md in the source of the game.
+
+Drive your Tesla
+================
+A modified version of Trollvei 84. Code: MIT, Copyright (c) 2026 @matthewabides and Copyright (c) 2026 ShalafiCoren.
+New models, textures and data of this version (the city and the mascot): CC BY 4.0, "Drive your Tesla by ShalafiCoren", https://creativecommons.org/licenses/by/4.0/
+The 3D model of the Tesla Model 3 belongs to Tesla, Inc. and is not covered by these licences. Tesla and Model 3 are trademarks of Tesla, Inc.
+Letters: Special Gothic, SIL Open Font License 1.1, https://openfontlicense.org
+
+This program contains people and movements from the Microsoft Rocketbox Avatar Library, https://github.com/microsoft/Microsoft-Rocketbox
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+This program contains meshoptimizer, https://github.com/zeux/meshoptimizer
+
+MIT License
+
+Copyright (c) 2016-2026 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

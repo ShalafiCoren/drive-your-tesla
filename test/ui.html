@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<title>La interfaz, con datos inventados</title>
+<link rel="icon" href="data:,">
+<base href="/">
+<!-- Todas las pantallas sin el juego.
+     ?p= carga · portada · wraps · ajustes · controles · paseo · vueltas · salida · tira · reves · fuera · pausa · fin · repeticion · averia · sinwebgpu · tarjeta
+     &fondo=calle|ruta de una imagen   &mano=mando  enseña botones   &wrap=<id> &pintura=rojo &unidades=mph   &hud=0  sin marcador   &vivo=1  corre el tiempo
+     carga: &x=.4 &paso=Texto   salida: &n=3 (segundos que faltan)   fin: &n=10 (vueltas) &record=1   vueltas: &v=60 (km/h) &kw=180 &testigos=1 &marcha=-1   repeticion: &barra=0 sin datos de la película
+     &aviso=nuevo|mal   &grafica=Intel(R) Graphics   &mudo=1  el servidor de wraps no contesta   &luz=1 fondo casi blanco, el peor para leer
+     En la consola: ui, hud, registro (lo que se ha pedido al juego). -->
+<style>
+  html, body { margin: 0; height: 100%; background: #16181c; overflow: hidden; }
+  #fondo { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+</style>
+<img id="fondo" alt="" hidden>
+<script type="module" src="/test/ui.ts"></script>
+</html>

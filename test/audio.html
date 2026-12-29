@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Escucha del coche</title>
+<link rel="icon" href="data:,">
+<!-- Cada sonido del coche por separado, sin el juego. No suena nada hasta que se pulsa un botón.
+     Cada fila se marca (bien, más fuerte, más flojo, no se parece) y las marcas se copian o se descargan.
+     En la consola: toca(n) hace sonar la fila n; calla() para. -->
+<style>
+  :root { color-scheme: dark; --pintura: #f4f6f7; --asfalto: #26292e; --hondo: #14161a; --bordillo: #a7afb8; --gris: #59616b; --ambar: #ffb020; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--hondo); color: var(--pintura); font: 400 17px/1.4 'Special Gothic', 'Segoe UI', sans-serif; font-variant-numeric: tabular-nums; }
+  main { max-width: 1060px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font: 400 34px/1.1 'Special Gothic Expanded One', 'Special Gothic', sans-serif; margin: 0 0 6px; }
+  h2 { font-size: 20px; font-weight: 600; margin: 40px 0 10px; }
+  p { margin: 0 0 18px; color: var(--bordillo); max-width: 64ch; }
+  .cinta { position: sticky; top: 0; z-index: 1; background: var(--hondo); padding: 10px 0; }
+  canvas { display: block; width: 100%; height: 110px; background: #0b0c0f; border-radius: 6px; }
+  .cinta output { display: block; min-height: 24px; padding-top: 6px; color: var(--ambar); }
+  ol { list-style: none; margin: 0; padding: 0; }
+  li { display: grid; grid-template-columns: 92px 1fr auto; gap: 16px; align-items: center; padding: 10px 12px; border-radius: 6px; }
+  li:nth-child(odd) { background: #1b1e23; }
+  li.suena { background: var(--asfalto); }
+  li b { display: block; font-weight: 600; } li small { color: var(--bordillo); font-size: 15px; }
+  button { font: inherit; font-weight: 600; color: var(--hondo); background: var(--pintura); border: 0; border-radius: 5px; padding: 7px 14px; cursor: pointer; }
+  .suena button { background: var(--ambar); }
+  fieldset { display: flex; flex-wrap: wrap; gap: 4px; border: 0; margin: 0; padding: 0; }
+  fieldset label { cursor: pointer; } fieldset input { position: absolute; opacity: 0; }
+  fieldset span { display: block; padding: 5px 10px; border: 1px solid #3b4148; border-radius: 5px; color: var(--bordillo); }
+  fieldset label:hover span { color: var(--pintura); border-color: var(--gris); }
+  fieldset input:checked + span { background: var(--pintura); color: var(--hondo); font-weight: 600; }
+  :is(button, input, select):focus-visible, fieldset input:focus-visible + span { outline: 3px solid var(--ambar); outline-offset: 2px; }
+  .mano { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 10px 32px; }
+  .mano label { display: grid; grid-template-columns: 96px 1fr 72px; gap: 12px; align-items: center; } .mano output { text-align: right; }
+  input[type=range] { width: 100%; accent-color: var(--pintura); } select { font: inherit; color: var(--pintura); background: var(--asfalto); border: 1px solid var(--gris); border-radius: 5px; padding: 6px; }
+  .fin { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  @media (max-width: 720px) { li { grid-template-columns: 92px 1fr; } fieldset { grid-column: 1 / -1; } }
+</style>
+<main>
+  <h1>Escucha del coche</h1>
+  <p>Todo está calculado y medido, pero nadie lo ha oído. Pulsa cada sonido y marca cómo lo encuentras. Con auriculares se oye mejor.</p>
+  <div class="cinta"><canvas id="cinta" width="1020" height="110" aria-label="Lo que suena, dibujado: abajo grave, arriba agudo"></canvas><output id="ahora"></output></div>
+  <ol id="lista"></ol>
+  <h2>A mano</h2>
+  <div class="mano" id="mano"></div>
+  <h2>Tus marcas</h2>
+  <div class="fin"><button id="copia">Copiar</button><button id="baja">Descargar</button><span id="cuenta"></span></div>
+</main>
+<script type="module" src="/test/audio.ts"></script>
+</html>

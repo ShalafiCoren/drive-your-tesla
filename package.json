@@ -1,0 +1,38 @@
+{
+  "name": "drive-your-tesla",
+  "homepage": "https://github.com/ShalafiCoren/drive-your-tesla",
+  "repository": { "type": "git", "url": "https://github.com/ShalafiCoren/drive-your-tesla.git" },
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Tesla Model 3 in a wet city at dusk, in your browser: WebGPU without a game engine. A modified version of RallyBench.",
+  "license": "MIT",
+  "author": "Matthew Abides (https://x.com/matthewabides)",
+  "contributors": [
+    "ShalafiCoren"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5199 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "node test/pace.test.ts && node test/body.test.ts && node test/partida.ts && node test/fisica.aguante.ts && node test/audio_prueba.ts",
+    "build": "tsc --noEmit -p tsconfig.build.json && vite build && node tools/manifest.mjs dist/assets drop=car_dummy",
+    "check-release": "node tools/check_release.mjs dist",
+    "preview": "vite preview --port 5198 --strictPort",
+    "shot": "node tools/shot.mjs",
+    "bench": "node tools/bench.mjs",
+    "drive": "node tools/drive.mjs",
+    "compare": "python3 tools/compare.py"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.74",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  },
+  "dependencies": {
+    "meshoptimizer": "^1.3.0"
+  }
+}

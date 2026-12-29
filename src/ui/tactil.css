@@ -1,0 +1,26 @@
+/* Los mandos de un móvil (tactil.ts). La zona que se toca es mucho mayor que el dibujo: con el pulgar no se apunta. */
+.tactil { position: absolute; inset: 0; display: none; touch-action: none; -webkit-touch-callout: none; }
+.ui.dedos[data-pagina='marcador'] .tactil { display: block; }
+.zona { position: absolute; bottom: 0; top: 34%; pointer-events: auto; touch-action: none; }
+.direccion { left: 0; width: 42%; display: flex; align-items: flex-end; gap: .16rem; padding: 0 0 max(.4rem, env(safe-area-inset-bottom)) max(.45rem, env(safe-area-inset-left)); }
+.pedal { display: flex; align-items: flex-end; padding-bottom: max(.4rem, env(safe-area-inset-bottom)); } .freno { right: 21%; width: 21%; justify-content: flex-end; padding-right: .1rem; } .gas { right: 0; width: 21%; justify-content: flex-end; padding-right: max(.45rem, env(safe-area-inset-right)); }
+.tactil :is(.flecha, .cara, .redondo) { display: grid; place-items: center; background: rgba(20, 22, 26, .5); border: .03rem solid rgba(244, 246, 247, .7); border-radius: .22rem; transition: background .08s, transform .08s; } .tactil .si { background: rgba(244, 246, 247, .92); color: var(--hondo); transform: scale(.96); }
+.tactil svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.flecha { width: 1.55rem; height: 1.55rem; } .flecha svg { width: .95rem; height: .95rem; stroke-width: 5; }
+.cara { width: 1.42rem; height: 1.95rem; padding: .16rem 0 .12rem; } .gas .cara { height: 2.3rem; } .cara svg { width: .85rem; height: auto; flex: 1; } .cara b { font-size: .27rem; line-height: 1; }
+.botones-tactiles { position: absolute; top: max(.3rem, env(safe-area-inset-top)); right: calc(2.75rem + env(safe-area-inset-right)); display: flex; gap: .14rem; pointer-events: auto; } .tactil .redondo { width: .94rem; height: .94rem; border-radius: 50%; } .redondo svg { width: .52rem; height: .52rem; }
+.tactil .a-la-calle { position: absolute; left: 50%; bottom: 2.35rem; transform: translateX(-50%); display: none; min-height: .9rem; padding: 0 .4rem; border-radius: .2rem; background: var(--pintura); color: var(--hondo); font-size: .32rem; font-weight: 600; pointer-events: auto; } .marcador:has(.fuera.si) ~ .tactil .a-la-calle { display: block; }
+
+/* con dedos sobran las teclas pintadas, y lo que caería debajo de los pulgares */
+.ui.dedos kbd, .ui.dedos .portada nav > :nth-child(2) { display: none; }
+.ui.dedos :is(.guia, .pistas > .pista, .portada .pistas, .bateria, .marcador .fuera, .buscador) { display: none; } .ui.dedos .cuadro { transform: translateX(-50%) scale(.74); transform-origin: 50% 100%; bottom: .22rem; } .ui.dedos .plano { transform: scale(.86); transform-origin: 100% 0; } .ui.dedos .con-tira .botones-tactiles, .ui.dedos.con-tira .botones-tactiles { top: 2.5rem; }
+.ui.dedos :is(.plazas, .panel) { touch-action: pan-y; } .ui.dedos .volver { min-height: .8rem; font-size: .3rem; }
+
+/* poca altura: un móvil tumbado. Se queda lo que hace falta para salir a conducir; lo demás está en Ajustes o se desliza */
+@media (max-height: 560px) {
+  .dedos .portada .columna { top: max(.38rem, env(safe-area-inset-top)); bottom: max(.3rem, env(safe-area-inset-bottom)); left: max(.7rem, env(safe-area-inset-left)); } .dedos .portada h1 { font-size: .3rem; } .dedos .salidas { gap: .16rem; } .dedos .salida .letras { font-size: .92rem; } .dedos .garaje .fila:not(.de-wrap), .dedos .cifras { display: none; }
+  .dedos .panel { padding: .36rem .7rem .3rem max(.7rem, env(safe-area-inset-left)); overflow: hidden auto; overscroll-behavior: contain; } .dedos .panel h2 { font-size: .6rem; } .dedos .acciones { margin-top: .24rem; } .dedos .accion { font-size: .31rem; padding: .1rem .24rem; }
+  .dedos .ajustes .panel { width: 100%; box-sizing: border-box; } .dedos .carga .titulo { top: .7rem; } .dedos .carga .letras { font-size: 1rem; } .dedos .galeria .pie { display: none; }
+}
+/* de pie no se conduce: se dice, y el juego sigue detrás */
+.gira { display: none; } @media (orientation: portrait) { .ui.dedos .gira { position: absolute; inset: 0; z-index: 30; display: grid; place-content: center; justify-items: center; gap: .3rem; padding: .6rem; text-align: center; font-size: .42rem; font-weight: 600; line-height: 1.25; background: rgba(20, 22, 26, .82); pointer-events: auto; } .gira svg { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linejoin: round; stroke-linecap: round; } }

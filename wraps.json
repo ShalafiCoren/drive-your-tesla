@@ -1,0 +1,110 @@
+{
+ "carpetas": [
+  {
+   "ruta": "wraps/mis-wraps",
+   "grupo": "Los que has puesto tú",
+   "tuyos": true
+  },
+  {
+   "ruta": "wraps/recien-hechos",
+   "grupo": "Recién hechos"
+  },
+  {
+   "ruta": "wraps/coches-de-juguete",
+   "grupo": "De coches de juguete"
+  },
+  {
+   "ruta": "wraps/ideas-nuevas",
+   "grupo": "Ideas nuevas"
+  },
+  {
+   "ruta": "wraps/ideas-nuevas-2",
+   "grupo": "Ideas nuevas"
+  },
+  {
+   "ruta": "wraps/corregidos",
+   "grupo": "Corregidos"
+  },
+  {
+   "ruta": "wraps/corregidos-2",
+   "grupo": "Corregidos"
+  },
+  {
+   "ruta": "wraps/de-agosto",
+   "grupo": "Los de agosto"
+  }
+ ],
+ "notas": {
+  "Cortina de humo v2": 8,
+  "Tejados de noche v2": 8,
+  "Kaiju sale del mar v2": 9,
+  "Katana I v2": 8,
+  "Kintsugi II v2": 8,
+  "Katana II v2": 7,
+  "Mascaras noh v2": 5,
+  "Fuyu v2": 7,
+  "Momiji v2": 7,
+  "Kaiju cartel del 62 v2": 7,
+  "La luna de agosto v2": 7,
+  "Tanabata v2": 5,
+  "Kintsugi III v2": 5,
+  "JAX Trayectoria v2": 1,
+  "Kumadori v2": 5,
+  "Mascaras noh r2": 8,
+  "Kintsugi III r2": 8,
+  "Tanabata r2": 9,
+  "Kumadori r2": 8,
+  "La luna de agosto r2": 8,
+  "Katana I r2": 8,
+  "Kintsugi II r2": 9,
+  "Katana II r2": 9,
+  "Tejados de noche r2": 7,
+  "Kaiju sale del mar r2": 8,
+  "Fuyu r2": 9,
+  "Cortina de humo r2": 9,
+  "Momiji r2": 8,
+  "Kumadori r3": 8,
+  "Tejados de noche r4": 8,
+  "Tejados de noche r4b": 8,
+  "Tejados de noche r4c": 8,
+  "Caracol y caballero": 9,
+  "Lo que ve el coche": 9,
+  "Jardin seco": 9,
+  "Corte limpio": 7,
+  "Dos de oros": 5,
+  "Cuaderno de clase": 5,
+  "Remendado": 4,
+  "El que sorbe": 7,
+  "Sukajan": 5,
+  "Serpiente de turquesa": 4,
+  "Manton de Manila": 3,
+  "Dragon fosil": 9
+ },
+ "nombres": {
+  "ONMYOJI onm1": "Onmyoji 1",
+  "ONMYOJI onm2": "Onmyoji 2",
+  "ONMYOJI onm3": "Onmyoji 3",
+  "Irezumi ire1": "Irezumi 1",
+  "Irezumi ire2": "Irezumi 2",
+  "Irezumi ire3": "Irezumi 3",
+  "JAX H-IIA": "JAXA, cohete H-IIA",
+  "JAX Parche de mision": "JAXA, parche de misión",
+  "JAX Trayectoria": "JAXA, trayectoria",
+  "JAX Trayectoria v2": "JAXA, trayectoria",
+  "sum2 sumi-e": "Sumi-e 2",
+  "sum3 sumi-e": "Sumi-e 3",
+  "drf3 Bosozoku Yoroshiku": "Bosozoku Yoroshiku II",
+  "MAT1 Hanabi - noche de fuegos": "Hanabi, noche de fuegos II",
+  "Katana - Hamon": "Katana, hamon",
+  "samurai y sol rojo": "Samurái y sol rojo",
+  "EVA-01 Shogouki": "EVA-01",
+  "Caracol y caballero": "El caracol y el caballero",
+  "Jardin seco": "Jardín seco",
+  "Manton de Manila": "Mantón de Manila",
+  "Dragon fosil": "El dragón del estrato nueve",
+  "Armadura": "La armadura del señor",
+  "Agujero negro": "Se lo traga la rueda",
+  "Cebra": "La cebra que corre más que sus rayas",
+  "Escala 1 a 1": "Escala 1:1"
+ }
+}

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conduce por tu barrio</title>
+<meta name="theme-color" content="#26292e">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/icons/conduce-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/icons/conduce-256.png" type="image/png" sizes="256x256">
+<style>html,body{margin:0;height:100%;background:#26292e;overflow:hidden;overscroll-behavior:none}#view{position:fixed;inset:0;width:100vw;height:100vh;display:block}#foto{position:fixed;inset:0;width:100%;height:100%;object-fit:cover}</style>
+</head>
+<body><canvas id="view" tabindex="-1"></canvas>
+<!-- Lo primero que se ve, antes de que llegue el juego: tu coche como lo dejaste, o el de casa. Después la adopta la pantalla de carga (src/ui/foto.ts). -->
+<img id="foto" alt="" src="/src/ui/carga.webp">
+<script>try{var f=localStorage.getItem('conduce.foto');if(f)document.getElementById('foto').src=f}catch(e){}</script>
+<!-- Si el navegador no tiene WebGPU, la propia interfaz lo explica. No se pide nada fuera de este ordenador. -->
+<script type="module" src="/src/barrio/main.ts"></script>
+</body>
+</html>
